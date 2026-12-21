@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kev Stessens</title>
+    <meta name="description" content="Kev Stessens, Vancouver, British Columbia. Maker of Macrosnap, an on-device food log for iPhone." />
+    <meta name="theme-color" content="#121014" />
+    <link rel="canonical" href="https://kevinstessens.com/" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23121014'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%2300d4a8'/%3E%3C/svg%3E" />
+    <style>
+      @font-face { font-family: Urbanist; src: url("assets/Urbanist-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+      @font-face { font-family: Urbanist; src: url("assets/Urbanist-SemiBold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+      *, *::before, *::after { box-sizing: border-box; }
+      html { color-scheme: dark; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        min-height: 100svh;
+        display: grid;
+        align-items: center;
+        padding: 3rem 1.5rem;
+        font: 400 1.1rem/1.55 Urbanist, ui-sans-serif, system-ui, sans-serif;
+        color: #fff;
+        background:
+          radial-gradient(ellipse 58% 48% at 14% 12%, rgba(0, 212, 168, 0.34), transparent 68%),
+          radial-gradient(ellipse 50% 44% at 92% 18%, rgba(122, 77, 255, 0.34), transparent 70%),
+          #121014;
+      }
+      main { width: 100%; max-width: 38rem; margin: 0 auto; }
+      h1 { margin: 0; font-size: clamp(2.6rem, 9vw, 4.2rem); font-weight: 600; line-height: 1.05; letter-spacing: -0.04em; }
+      .where { margin: 0.75rem 0 3rem; color: rgba(255, 255, 255, 0.7); }
+      a { color: inherit; }
+      .project {
+        display: flex;
+        align-items: center;
+        gap: 1.1rem;
+        padding: 1.1rem;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 1.6rem;
+        background: rgba(255, 255, 255, 0.07);
+        text-decoration: none;
+      }
+      .project:hover { background: rgba(255, 255, 255, 0.12); }
+      a:focus-visible { outline: 2px solid #00d4a8; outline-offset: 4px; }
+      .project img { flex: none; width: 4rem; height: 4rem; border-radius: 1rem; }
+      .project strong { display: block; font-size: 1.25rem; font-weight: 600; letter-spacing: -0.02em; }
+      .project span span { color: rgba(255, 255, 255, 0.7); }
+      .links { margin: 2rem 0 0; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Kev Stessens</h1>
+      <p class="where">Vancouver, British Columbia</p>
+      <a class="project" href="/macrosnap-site/">
+        <img src="assets/macrosnap.png" width="64" height="64" alt="" />
+        <span>
+          <strong>Macrosnap</strong>
+          <span>A food log for iPhone that keeps your photos and estimates on the phone.</span>
+        </span>
+      </a>
+      <p class="links"><a href="https://github.com/kevstessens">GitHub</a></p>
+    </main>
+  </body>
+</html>

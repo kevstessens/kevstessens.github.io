@@ -109,6 +109,8 @@
       .ai-metrics { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
       .ai-metrics li { background: rgba(9, 9, 11, 0.5); border: 1px solid var(--line); border-radius: 1rem; padding: 1rem 1.1rem; }
       .ai-metrics b { display: block; font-size: 2.1rem; font-weight: 600; letter-spacing: -0.04em; line-height: 1; background: linear-gradient(90deg, var(--green), var(--blue)); -webkit-background-clip: text; background-clip: text; color: transparent; width: max-content; }
+      .ai-metrics .fig { display: flex; align-items: baseline; gap: 0.4rem; }
+      .ai-metrics small { font-size: 0.8rem; font-weight: 500; color: var(--mute); }
       .ai-metrics span { display: block; color: var(--mute); font-size: 0.88rem; margin-top: 0.4rem; line-height: 1.4; }
 
       /* Sections */
@@ -261,10 +263,10 @@
               <p>I led Amazon's Vancouver Payment Products organization from AI exploration to shipping AI-first. Working with external partners and dependencies, we shipped agents, knowledge bases and tooling that more than tripled productivity. I stay hands-on with the tools myself.</p>
             </div>
             <ul class="ai-metrics">
-              <li><b>3×+</b><span>normalized deployments per builder, year over year</span></li>
-              <li><b>3×+</b><span>code reviews reaching production, year over year</span></li>
-              <li><b>40%+</b><span>lower operational cost and incidents</span></li>
-              <li><b>0</b><span>manual interventions in production</span></li>
+              <li><p class="fig"><small>over</small><b>3×</b></p><span>normalized deployments per builder, year over year</span></li>
+              <li><p class="fig"><small>over</small><b>3×</b></p><span>code reviews reaching production, year over year</span></li>
+              <li><p class="fig"><small>over</small><b>40%</b></p><span>lower operational cost and incidents</span></li>
+              <li><p class="fig"><b>0</b></p><span>manual interventions in production</span></li>
             </ul>
           </div>
         </div>

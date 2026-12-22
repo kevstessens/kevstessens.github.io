@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Kev Stessens · Engineering Executive</title>
-    <meta name="description" content="Kev Stessens, Head of Software Development Engineering at Amazon in Vancouver, British Columbia. Builds high-performance engineering teams and led the AI transformation of Amazon's Payments organization in Vancouver." />
+    <meta name="description" content="Kev Stessens, Head of Software Development Engineering at Amazon in Vancouver, British Columbia. Builds high-performance engineering teams and led the AI transformation of Amazon's Payment Products organization in Vancouver." />
     <meta name="theme-color" content="#09090B" />
     <link rel="canonical" href="https://kevinstessens.com/" />
     <meta property="og:type" content="website" />
@@ -102,8 +102,14 @@
       .stat b { display: block; font-size: 2.9rem; font-weight: 600; letter-spacing: -0.045em; line-height: 1; margin-top: 1.75rem; }
       .stat span:last-child { display: block; color: var(--mute); font-size: 0.92rem; margin-top: 0.4rem; }
       .ai { background: linear-gradient(135deg, rgba(124, 156, 255, 0.2), rgba(163, 217, 119, 0.08) 60%), var(--card); }
-      .ai p { max-width: 24rem; padding-right: 3rem; }
-      .rings { position: absolute; right: -1.5rem; top: -1.5rem; width: 9.5rem; opacity: 0.22; }
+      .ai-wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 2rem; align-items: center; padding: 1.75rem; }
+      .ai-copy p { color: var(--mute); margin-top: 0.6rem; max-width: 30rem; }
+      .ai-copy h3 { font-size: 1.5rem; }
+      .ai-copy { position: relative; z-index: 1; }
+      .ai-metrics { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+      .ai-metrics li { background: rgba(9, 9, 11, 0.5); border: 1px solid var(--line); border-radius: 1rem; padding: 1rem 1.1rem; }
+      .ai-metrics b { display: block; font-size: 2.1rem; font-weight: 600; letter-spacing: -0.04em; line-height: 1; background: linear-gradient(90deg, var(--green), var(--blue)); -webkit-background-clip: text; background-clip: text; color: transparent; width: max-content; }
+      .ai-metrics span { display: block; color: var(--mute); font-size: 0.88rem; margin-top: 0.4rem; line-height: 1.4; }
 
       /* Sections */
       section { padding-top: 5rem; }
@@ -177,6 +183,7 @@
         .intro { grid-row: auto; }
         .photo { grid-row: span 2; min-height: 0; }
         .side { grid-column: span 2; grid-template-columns: 1fr 1fr; }
+        .ai-wide { grid-template-columns: 1fr; gap: 1.5rem; }
         .head p { display: none; }
       }
       /* Phone */
@@ -186,6 +193,9 @@
         .intro { padding: 1.5rem; gap: 2rem; }
         .btns .btn { flex: 1 1 auto; }
         .stat b { font-size: 2.4rem; margin-top: 1.25rem; }
+        .ai-wide { padding: 1.4rem; }
+        .ai-metrics b { font-size: 1.75rem; }
+        .ai-metrics li { padding: 0.85rem; }
         .t { padding: 1.25rem; }
         .side { grid-template-columns: 1fr; }
         .xp { padding: 0.25rem 1.25rem; }
@@ -216,10 +226,10 @@
       <div class="wrap hero" id="top">
         <div class="bento">
           <div class="t intro span-3">
-            <span class="status"><i aria-hidden="true"></i>Vancouver, BC · Amazon</span>
+            <span class="status"><i aria-hidden="true"></i>Head of Engineering · Amazon Credit Products</span>
             <div>
               <h1>Engineering executive building <span class="grad">high-performance</span> teams.</h1>
-              <p class="lede">I'm <strong>Kev Stessens</strong>, Head of Software Development Engineering for <strong>Amazon's credit products</strong>. I led the AI transformation of Amazon's Payments organization in Vancouver, and I stay hands-on.</p>
+              <p class="lede">I'm <strong>Kev Stessens</strong>, Head of Software Development Engineering for <strong>Amazon's credit products</strong>. I led Amazon's Vancouver Payment Products organization from AI exploration to shipping AI-first, and I stay hands-on.</p>
               <div class="btns">
                 <a class="btn primary" href="#contact">Get in touch</a>
                 <a class="btn" href="https://www.linkedin.com/in/kevstessens" rel="me">
@@ -236,25 +246,27 @@
 
           <div class="t photo">
             <img src="assets/kev.jpg" width="480" height="480" alt="Kev Stessens" fetchpriority="high" />
-            <span class="tag" aria-hidden="true">Kev Stessens</span>
+            <span class="tag">Vancouver, BC</span>
           </div>
 
           <div class="t stat"><span class="lab">Team</span><b>200+</b><span>engineers across 12 global teams</span></div>
           <div class="t stat"><span class="lab">Scale</span><b>20M+</b><span>active cardholders in the U.S. and Canada</span></div>
-          <div class="t span-2">
-            <span class="lab">Now</span>
-            <h3>Head of SDE · Amazon Credit Products</h3>
-            <p>Four Amazon-branded credit cards, built with Amazon executives and partner banks in the U.S. and Canada.</p>
-          </div>
-
-          <div class="t ai span-2">
-            <svg class="rings" viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="1.5" aria-hidden="true"><circle cx="50" cy="50" r="18"/><circle cx="50" cy="50" r="32"/><circle cx="50" cy="50" r="46"/></svg>
-            <span class="lab">AI</span>
-            <h3>Led AI transformation</h3>
-            <p>For Amazon's Payments organization in Vancouver, and hands-on with the tools myself.</p>
-          </div>
           <div class="t stat"><span class="lab">Experience</span><b>15+</b><span>years, from startups to enterprise</span></div>
           <div class="t stat"><span class="lab">Patent</span><b>US</b><span>11,509,635 · secure data processing</span></div>
+
+          <div class="t ai ai-wide">
+            <div class="ai-copy">
+              <span class="lab">AI transformation · 2026</span>
+              <h3>From AI exploration to shipping AI-first</h3>
+              <p>I led Amazon's Vancouver Payment Products organization from AI exploration to shipping AI-first. Working with external partners and dependencies, we shipped agents, knowledge bases and tooling that more than tripled productivity. I stay hands-on with the tools myself.</p>
+            </div>
+            <ul class="ai-metrics">
+              <li><b>3×+</b><span>normalized deployments per builder, year over year</span></li>
+              <li><b>3×+</b><span>code reviews reaching production, year over year</span></li>
+              <li><b>40%+</b><span>lower operational cost and incidents</span></li>
+              <li><b>0</b><span>manual interventions in production</span></li>
+            </ul>
+          </div>
         </div>
       </div>
 
@@ -265,7 +277,7 @@
             <div class="t about-text span-3">
               <p>I'm a technology leader with over 15 years of experience driving software engineering strategy in startups, small and mid-sized companies, and enterprise. My background is in <strong>mobile</strong>, <strong>rapid application development</strong>, and <strong>credit and payment processing</strong>.</p>
               <p>At <strong>Amazon</strong> I lead more than 200 software, systems and quality engineers across 12 global teams, building the software behind Amazon's co-branded credit cards in the U.S. and Canada. My focus is <strong>building high-performance teams</strong>: growing them from the ground up, with a culture of innovation, inclusion and operational excellence.</p>
-              <p>I led the <strong>AI transformation</strong> of Amazon's Payments organization in Vancouver, and I stay hands-on with the tools myself. My job is the team rather than the code, but I have a strong engineering foundation from years of building, founding companies and teaching in Argentina, and I step in when it's needed.</p>
+              <p>In 2026 I led the <strong>AI transformation</strong> of Amazon's Vancouver Payment Products organization, more than tripling productivity while cutting operational cost and incidents by over 40%. I stay hands-on with the tools myself. My job is the team rather than the code, but I have a strong engineering foundation from years of building, founding companies and teaching in Argentina, and I step in when it's needed.</p>
             </div>
             <div class="side">
               <div class="t">
@@ -291,7 +303,7 @@
                 <div>
                   <h3>Head of Software Development Engineering</h3>
                   <p class="org"><b>Amazon</b> · Credit Products <span class="chip now">Current</span></p>
-                  <p class="desc">Lead over 200 software, systems and quality engineers, through three layers of managers across 12 global teams. Own key software for Amazon's credit products, serving more than 20 million active cardholders in the U.S. and Canada and about 15 million new applications a year. Work with Amazon executives and partner banks on four Amazon-branded credit products, and build shared capabilities used by 40+ Amazon businesses worldwide. Led the AI transformation of the Vancouver Payments organization.</p>
+                  <p class="desc">Lead over 200 software, systems and quality engineers, through three layers of managers across 12 global teams. Own key software for Amazon's credit products, serving more than 20 million active cardholders in the U.S. and Canada and about 15 million new applications a year. Work with Amazon executives and partner banks on four Amazon-branded credit products, and build shared capabilities used by 40+ Amazon businesses worldwide. In 2026, led the organization from AI exploration to shipping AI-first: agents, knowledge bases and tooling that more than tripled deployments per builder and code reviews reaching production year over year, cut operational cost and incidents by over 40%, and kept manual interventions in production at zero.</p>
                 </div>
               </li>
               <li class="role">

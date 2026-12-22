@@ -4,185 +4,195 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Kev Stessens · Engineering Executive</title>
-    <meta name="description" content="Kev Stessens, Head of Software Development Engineering at Amazon in Vancouver, British Columbia, with over 15 years in software. Leads high-performance engineering teams and AI transformation." />
-    <meta name="theme-color" content="#13110F" />
+    <meta name="description" content="Kev Stessens, Head of Software Development Engineering at Amazon in Vancouver, British Columbia. Builds high-performance engineering teams and led the AI transformation of Amazon's Payments organization in Vancouver." />
+    <meta name="theme-color" content="#09090B" />
     <link rel="canonical" href="https://kevinstessens.com/" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Kev Stessens · Engineering Executive" />
     <meta property="og:description" content="Engineering executive in Vancouver who builds high-performance teams." />
     <meta property="og:url" content="https://kevinstessens.com/" />
     <meta property="og:image" content="https://kevinstessens.com/assets/kev.jpg" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2313110F'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23A3D977'/%3E%3C/svg%3E" />
-    <link rel="preload" href="assets/Urbanist-SemiBold.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23A3D977'/%3E%3Cstop offset='1' stop-color='%237C9CFF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='%2309090B'/%3E%3Ccircle cx='16' cy='16' r='7' fill='url(%23g)'/%3E%3C/svg%3E" />
+    <link rel="preload" href="assets/InterTight-latin.woff2" as="font" type="font/woff2" crossorigin />
     <style>
-      @font-face { font-family: Urbanist; src: url("assets/Urbanist-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
-      @font-face { font-family: Urbanist; src: url("assets/Urbanist-SemiBold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+      @font-face {
+        font-family: "Inter Tight";
+        src: url("assets/InterTight-latin.woff2") format("woff2");
+        font-weight: 400 700;
+        font-style: normal;
+        font-display: swap;
+      }
 
       :root {
-        --ink: #13110F;
-        --ink-2: #1C1916;
-        --ink-3: #26221E;
-        --paper: #FBF6EE;
-        --muted: rgba(251, 246, 238, 0.68);
-        --faint: rgba(251, 246, 238, 0.14);
-        --leaf: #A3D977;
-        --honey: #F2B544;
-        --rose: #EE8FB4;
-        --radius: 1.25rem;
-        --wrap: 68rem;
+        --bg: #09090B;
+        --card: #131316;
+        --card-2: #18181C;
+        --line: rgba(255, 255, 255, 0.08);
+        --line-2: rgba(255, 255, 255, 0.16);
+        --text: #F4F4F5;
+        --mute: #A1A1AA;
+        --green: #A3D977;
+        --blue: #7C9CFF;
+        --radius: 1.5rem;
+        --gap: 0.9rem;
       }
       *, *::before, *::after { box-sizing: border-box; }
-      html { color-scheme: dark; scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
-      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      html { color-scheme: dark; scroll-behavior: smooth; scroll-padding-top: 5.5rem; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
       body {
         margin: 0;
-        font: 400 1.0625rem/1.6 Urbanist, ui-sans-serif, system-ui, -apple-system, sans-serif;
-        color: var(--paper);
-        background: var(--ink);
+        background: var(--bg);
+        color: var(--text);
+        font: 400 1rem/1.55 "Inter Tight", ui-sans-serif, system-ui, -apple-system, sans-serif;
         -webkit-font-smoothing: antialiased;
       }
-      a { color: inherit; text-underline-offset: 0.2em; }
-      a:focus-visible, .btn:focus-visible { outline: 2px solid var(--leaf); outline-offset: 3px; border-radius: 0.4rem; }
-      h1, h2, h3 { font-weight: 600; letter-spacing: -0.025em; line-height: 1.15; margin: 0; }
-      p { margin: 0; }
-      .wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 1.5rem; }
-      .skip { position: absolute; left: -999px; top: 0.5rem; background: var(--leaf); color: var(--ink); padding: 0.5rem 1rem; border-radius: 0.5rem; z-index: 10; }
-      .skip:focus { left: 0.5rem; }
-
+      a { color: inherit; text-decoration: none; }
+      :focus-visible { outline: 2px solid var(--green); outline-offset: 3px; border-radius: 0.6rem; }
+      h1, h2, h3, p { margin: 0; }
+      h1, h2, h3 { font-weight: 600; letter-spacing: -0.03em; line-height: 1.1; }
+      ul, ol { margin: 0; padding: 0; list-style: none; }
+      .wrap { width: 100%; max-width: 72rem; margin: 0 auto; padding: 0 1.25rem; }
+      .skip { position: absolute; left: -999px; top: 0.75rem; z-index: 20; background: var(--text); color: var(--bg); padding: 0.5rem 1rem; border-radius: 99px; }
+      .skip:focus { left: 0.75rem; }
+      .icon { width: 1rem; height: 1rem; flex: none; }
 
       /* Header */
-      .top { position: sticky; top: 0; z-index: 5; background: rgba(19, 17, 15, 0.82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--faint); }
-      .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 3.75rem; }
-      .brand { font-weight: 600; text-decoration: none; letter-spacing: -0.02em; white-space: nowrap; }
-      .brand span { color: var(--leaf); }
-      .top nav ul { display: flex; gap: 1.5rem; list-style: none; margin: 0; padding: 0; }
-      .top nav a { text-decoration: none; color: var(--muted); font-size: 0.95rem; }
-      .top nav a:hover { color: var(--paper); }
+      .top { position: sticky; top: 0; z-index: 10; padding: 0.9rem 0; background: linear-gradient(var(--bg) 55%, rgba(9, 9, 11, 0)); }
+      .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+      .brand { font-weight: 600; letter-spacing: -0.02em; padding: 0.4rem 0.25rem; }
+      .pill { display: flex; gap: 0.2rem; background: rgba(19, 19, 22, 0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid var(--line); border-radius: 99px; padding: 0.3rem; }
+      .pill a { padding: 0.4rem 0.9rem; border-radius: 99px; color: var(--mute); font-size: 0.875rem; transition: color 0.15s, background 0.15s; }
+      .pill a:hover { color: var(--text); background: rgba(255, 255, 255, 0.06); }
+      .pill a.cta { background: var(--text); color: var(--bg); font-weight: 500; }
+
+      /* Bento */
+      .bento { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); }
+      .t { position: relative; overflow: hidden; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; }
+      a.t { transition: border-color 0.2s, transform 0.2s, background 0.2s; }
+      a.t:hover { border-color: var(--line-2); background: var(--card-2); transform: translateY(-2px); }
+      .span-2 { grid-column: span 2; }
+      .span-3 { grid-column: span 3; }
+      .lab { display: block; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--mute); }
+      .t h3 { font-size: 1.3rem; margin-top: 0.9rem; }
+      .t > p { color: var(--mute); margin-top: 0.35rem; }
 
       /* Hero */
-      .hero {
-        padding: 6rem 0 5rem;
+      .hero { padding-top: 0.5rem; }
+      .intro {
+        grid-row: span 2; display: flex; flex-direction: column; justify-content: space-between; gap: 2.5rem; padding: 1.75rem;
         background:
-          radial-gradient(ellipse 45% 60% at 8% 0%, rgba(163, 217, 119, 0.16), transparent 70%),
-          radial-gradient(ellipse 40% 55% at 95% 10%, rgba(238, 143, 180, 0.13), transparent 70%);
+          radial-gradient(120% 90% at 0% 0%, rgba(163, 217, 119, 0.14), transparent 55%),
+          radial-gradient(90% 80% at 100% 100%, rgba(124, 156, 255, 0.15), transparent 60%),
+          var(--card);
       }
-      .hero .wrap { display: grid; grid-template-columns: 1fr auto; gap: 3rem; align-items: center; }
-      .eyebrow { display: inline-flex; align-items: center; gap: 0.5rem; color: var(--muted); font-size: 0.95rem; margin-bottom: 1.25rem; }
-      .eyebrow::before { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--leaf); box-shadow: 0 0 0 4px rgba(163, 217, 119, 0.18); }
-      .hero h1 { font-size: clamp(2.75rem, 7vw, 4.75rem); letter-spacing: -0.045em; line-height: 1.02; }
-      .hero h1 em { font-style: normal; color: var(--leaf); white-space: nowrap; }
-      .lede { margin-top: 1.5rem; max-width: 36rem; font-size: clamp(1.1rem, 2.2vw, 1.3rem); color: var(--muted); }
-      .lede strong { color: var(--paper); font-weight: 600; }
-      .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2.25rem; }
-      .btn { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px; font-weight: 600; text-decoration: none; border: 1px solid var(--faint); transition: background 0.15s, border-color 0.15s; }
-      .btn:hover { background: rgba(251, 246, 238, 0.07); border-color: rgba(251, 246, 238, 0.3); }
-      .btn.primary { background: var(--leaf); border-color: var(--leaf); color: var(--ink); }
-      .btn.primary:hover { background: #b4e38c; }
-      .btn svg { width: 1.1rem; height: 1.1rem; flex: none; }
-      .photo {
-        width: clamp(10rem, 22vw, 15rem); aspect-ratio: 1; border-radius: 2rem; overflow: hidden;
-        background: linear-gradient(145deg, var(--ink-3), var(--ink-2));
-        border: 1px solid var(--faint);
-        display: grid; place-items: center; position: relative;
-        transform: rotate(2deg);
-        box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.8);
-      }
-      .photo img { width: 100%; height: 100%; object-fit: cover; }
-      .photo .initials { font-size: clamp(3rem, 7vw, 4.5rem); font-weight: 600; letter-spacing: -0.05em; color: var(--leaf); }
+      .status { display: inline-flex; align-items: center; gap: 0.55rem; width: max-content; font-size: 0.85rem; color: var(--mute); border: 1px solid var(--line); border-radius: 99px; padding: 0.3rem 0.85rem; }
+      .status i { width: 0.45rem; height: 0.45rem; border-radius: 50%; background: var(--green); box-shadow: 0 0 12px var(--green); }
+      .intro h1 { font-size: clamp(2.4rem, 5.4vw, 4.4rem); line-height: 1.0; letter-spacing: -0.045em; max-width: 46rem; }
+      .grad { white-space: nowrap; background: linear-gradient(90deg, var(--green), var(--blue)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+      .lede { color: var(--mute); font-size: 1.15rem; max-width: 38rem; margin-top: 1.1rem; }
+      .lede strong { color: var(--text); font-weight: 500; }
+      .btns { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.75rem; }
+      .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 2.85rem; padding: 0 1.25rem; border-radius: 99px; border: 1px solid var(--line-2); font-weight: 500; font-size: 0.95rem; transition: background 0.15s, border-color 0.15s; }
+      .btn:hover { background: rgba(255, 255, 255, 0.06); }
+      .btn.primary { background: var(--text); border-color: var(--text); color: var(--bg); }
+      .btn.primary:hover { background: #fff; }
+      .photo { grid-row: span 2; padding: 0; min-height: 22rem; }
+      .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+      .photo .tag { position: absolute; left: 0.8rem; bottom: 0.8rem; background: rgba(9, 9, 11, 0.7); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border: 1px solid var(--line); border-radius: 99px; padding: 0.3rem 0.8rem; font-size: 0.8rem; }
+      .stat b { display: block; font-size: 2.9rem; font-weight: 600; letter-spacing: -0.045em; line-height: 1; margin-top: 1.75rem; }
+      .stat span:last-child { display: block; color: var(--mute); font-size: 0.92rem; margin-top: 0.4rem; }
+      .ai { background: linear-gradient(135deg, rgba(124, 156, 255, 0.2), rgba(163, 217, 119, 0.08) 60%), var(--card); }
+      .ai p { max-width: 24rem; padding-right: 3rem; }
+      .rings { position: absolute; right: -1.5rem; top: -1.5rem; width: 9.5rem; opacity: 0.22; }
 
       /* Sections */
-      section { padding: 5rem 0; border-top: 1px solid var(--faint); }
-      .section-head { display: grid; grid-template-columns: 14rem 1fr; gap: 2rem; }
-      .kicker { color: var(--leaf); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
-      section h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); margin-top: 0.5rem; }
-      .body { display: grid; gap: 1.25rem; max-width: 42rem; color: var(--muted); font-size: 1.1rem; }
-      .body strong { color: var(--paper); font-weight: 600; }
+      section { padding-top: 5rem; }
+      .head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1.25rem; padding: 0 0.25rem; }
+      .head h2 { font-size: clamp(1.8rem, 3.6vw, 2.5rem); letter-spacing: -0.04em; }
+      .head p { color: var(--mute); max-width: 28rem; text-align: right; }
 
-      .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1rem; }
-      .stat { background: var(--ink-2); border: 1px solid var(--faint); border-radius: var(--radius); padding: 1.25rem; }
-      .stat b { display: block; font-size: 2rem; font-weight: 600; color: var(--paper); letter-spacing: -0.03em; line-height: 1.1; }
-      .stat span { font-size: 0.95rem; }
+      .about-text { display: grid; gap: 1rem; color: var(--mute); font-size: 1.08rem; padding: 1.75rem; }
+      .about-text strong { color: var(--text); font-weight: 500; }
+      .side { display: grid; gap: var(--gap); }
+      .side ul { margin-top: 0.75rem; display: grid; gap: 0.35rem; }
+      .side li span { color: var(--mute); }
 
       /* Experience */
-      .timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
-      .role { display: grid; grid-template-columns: 14rem 1fr; gap: 2rem; padding: 1.75rem 0; border-bottom: 1px solid var(--faint); }
+      .xp { padding: 0.25rem 1.75rem; }
+      .role { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 1.5rem; padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
       .role:last-child { border-bottom: 0; }
-      .when { color: var(--muted); font-size: 0.95rem; padding-top: 0.2rem; }
-      .role h3 { font-size: 1.3rem; }
-      .role .org { color: var(--leaf); font-weight: 600; margin-top: 0.15rem; }
-      .role p { color: var(--muted); margin-top: 0.75rem; max-width: 40rem; }
-      .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 0; padding: 0; list-style: none; }
-      .tags li { font-size: 0.85rem; padding: 0.25rem 0.7rem; border-radius: 999px; background: var(--ink-3); color: var(--muted); border: 1px solid var(--faint); }
+      .when { color: var(--mute); font-size: 0.88rem; line-height: 1.5; padding-top: 0.15rem; font-variant-numeric: tabular-nums; }
+      .role h3 { font-size: 1.2rem; margin: 0; }
+      .org { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.3rem; color: var(--mute); font-size: 0.92rem; }
+      .org b { color: var(--text); font-weight: 500; }
+      .chip { font-size: 0.75rem; padding: 0.15rem 0.6rem; border-radius: 99px; border: 1px solid var(--line-2); color: var(--mute); }
+      .chip.now { border-color: rgba(163, 217, 119, 0.45); color: var(--green); }
+      .role .desc { color: var(--mute); margin-top: 0.7rem; max-width: 44rem; }
 
       /* Projects */
-      .feature {
-        display: grid; grid-template-columns: 1.2fr 1fr; gap: 2.5rem; align-items: center;
-        padding: 2.5rem; border-radius: 1.75rem; text-decoration: none;
-        background:
-          radial-gradient(ellipse 70% 90% at 100% 0%, rgba(163, 217, 119, 0.18), transparent 70%),
-          radial-gradient(ellipse 60% 80% at 0% 100%, rgba(242, 181, 68, 0.12), transparent 70%),
-          var(--ink-2);
-        border: 1px solid var(--faint);
-        transition: border-color 0.15s, transform 0.15s;
-      }
-      .feature:hover { border-color: rgba(163, 217, 119, 0.5); }
-      .feature .app { display: flex; align-items: center; gap: 1rem; }
-      .feature .app img { width: 4.5rem; height: 4.5rem; border-radius: 1.1rem; flex: none; }
-      .feature h3 { font-size: 2rem; letter-spacing: -0.035em; }
-      .feature .platform { color: var(--muted); font-size: 0.95rem; }
-      .feature p { color: var(--muted); margin-top: 1.25rem; font-size: 1.1rem; }
-      .feature .more { display: inline-flex; gap: 0.4rem; margin-top: 1.5rem; color: var(--leaf); font-weight: 600; }
-      .feature ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
-      .feature li { display: flex; gap: 0.75rem; align-items: flex-start; background: rgba(19, 17, 15, 0.55); border: 1px solid var(--faint); border-radius: 1rem; padding: 0.9rem 1rem; color: var(--muted); font-size: 0.98rem; }
-      .feature li b { color: var(--paper); font-weight: 600; display: block; }
-      .dot { flex: none; width: 0.6rem; height: 0.6rem; border-radius: 50%; margin-top: 0.45rem; }
-
-      .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1rem; }
-      .card { background: var(--ink-2); border: 1px solid var(--faint); border-radius: var(--radius); padding: 1.5rem; }
-      .card h3 { font-size: 1.15rem; }
-      .card .meta { color: var(--leaf); font-size: 0.85rem; font-weight: 600; margin-top: 0.25rem; }
-      .card p { color: var(--muted); margin-top: 0.6rem; font-size: 0.98rem; }
-      .subhead { margin-top: 3.5rem; font-size: 1.25rem; }
+      .app { display: flex; flex-direction: column; gap: 1.25rem; padding: 1.75rem; }
+      .app-top { display: flex; align-items: center; gap: 1rem; }
+      .app-top img { width: 4rem; height: 4rem; border-radius: 1rem; flex: none; }
+      .app-top h3 { margin: 0; font-size: 1.5rem; }
+      .app-top .sub { color: var(--mute); font-size: 0.9rem; margin-top: 0.15rem; }
+      .arrow { margin-left: auto; width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; color: var(--mute); flex: none; transition: color 0.2s, border-color 0.2s, transform 0.2s; }
+      a.t:hover .arrow { color: var(--text); border-color: var(--text); transform: rotate(45deg); }
+      .app > p { color: var(--mute); }
+      .points { display: grid; gap: 0.5rem; margin-top: auto; }
+      .points li { display: flex; gap: 0.7rem; align-items: baseline; font-size: 0.93rem; color: var(--mute); }
+      .points li::before { content: ""; flex: none; width: 0.4rem; height: 0.4rem; border-radius: 50%; background: var(--dot, var(--green)); transform: translateY(-0.1rem); }
+      .points b { color: var(--text); font-weight: 500; }
+      .macro { background: radial-gradient(90% 80% at 100% 0%, rgba(163, 217, 119, 0.12), transparent 60%), var(--card); }
+      .looty { --dot: #4C9BFF; background: radial-gradient(90% 80% at 100% 0%, rgba(0, 123, 255, 0.16), transparent 60%), var(--card); }
 
       /* Background */
-      .cols { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
-      .cols .card ul { margin: 0.75rem 0 0; padding: 0; list-style: none; display: grid; gap: 0.75rem; }
-      .cols .card li { color: var(--muted); font-size: 0.98rem; }
-      .cols .card ul.tags { display: flex; gap: 0.5rem; }
-      .cols .card li b { color: var(--paper); font-weight: 600; display: block; }
+      .edu { margin-top: 0.4rem; }
+      .edu li { padding: 0.9rem 0; border-bottom: 1px solid var(--line); }
+      .edu li:last-child { border-bottom: 0; padding-bottom: 0; }
+      .edu b { display: block; font-weight: 500; }
+      .edu span { color: var(--mute); font-size: 0.92rem; }
+      .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+      .tags li { font-size: 0.85rem; padding: 0.35rem 0.8rem; border-radius: 99px; background: rgba(255, 255, 255, 0.04); border: 1px solid var(--line); }
 
       /* Contact */
-      .contact { text-align: center; padding: 6rem 0; background: radial-gradient(ellipse 50% 70% at 50% 100%, rgba(163, 217, 119, 0.14), transparent 70%); }
-      .contact h2 { font-size: clamp(2.2rem, 6vw, 3.5rem); letter-spacing: -0.04em; }
-      .contact p { color: var(--muted); margin: 1rem auto 0; max-width: 32rem; font-size: 1.15rem; }
-      .contact .actions { justify-content: center; }
+      .contact {
+        text-align: center; padding: 4.5rem 1.5rem;
+        background:
+          radial-gradient(60% 90% at 50% 120%, rgba(124, 156, 255, 0.22), transparent 70%),
+          radial-gradient(50% 70% at 50% -20%, rgba(163, 217, 119, 0.12), transparent 70%),
+          var(--card);
+      }
+      .contact h2 { font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: -0.05em; margin-top: 1rem; }
+      .contact p { color: var(--mute); max-width: 32rem; margin: 1rem auto 0; font-size: 1.1rem; }
+      .contact .btns { justify-content: center; }
 
-      footer { border-top: 1px solid var(--faint); padding: 2rem 0; color: var(--muted); font-size: 0.9rem; }
+      footer { padding: 3rem 0 2.5rem; color: var(--mute); font-size: 0.875rem; }
       footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+      footer a:hover { color: var(--text); }
 
       /* Tablet */
-      @media (max-width: 56rem) {
-        .section-head, .role { grid-template-columns: 1fr; gap: 0.5rem; }
-        .section-head { gap: 1.5rem; }
-        .feature { grid-template-columns: 1fr; padding: 1.75rem; gap: 1.75rem; }
-        .grid { grid-template-columns: repeat(2, 1fr); }
+      @media (max-width: 60rem) {
+        .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .span-3 { grid-column: span 2; }
+        .intro { grid-row: auto; }
+        .photo { grid-row: span 2; min-height: 0; }
+        .side { grid-column: span 2; grid-template-columns: 1fr 1fr; }
+        .head p { display: none; }
       }
       /* Phone */
       @media (max-width: 40rem) {
-        .wrap { padding: 0 1.25rem; }
-        .top nav { display: none; }
-        .hero { padding: 3rem 0 3.5rem; }
-        .hero .wrap { grid-template-columns: 1fr; gap: 2rem; }
-        .photo { order: -1; width: 7.5rem; border-radius: 1.5rem; transform: none; }
-        .grid { grid-template-columns: 1fr; }
-        .photo .initials { font-size: 2.75rem; }
-        .actions .btn { flex: 1 1 auto; justify-content: center; }
-        section { padding: 3.5rem 0; }
-        .stats { grid-template-columns: 1fr 1fr; }
-        .stats .stat:last-child { grid-column: 1 / -1; }
-        .grid, .cols { grid-template-columns: 1fr; }
-        .feature h3 { font-size: 1.6rem; }
-        .contact { padding: 4rem 0; }
+        .pill a:not(.cta) { display: none; }
+        .photo { order: -1; grid-column: span 2; grid-row: auto; aspect-ratio: 4 / 3; }
+        .intro { padding: 1.5rem; gap: 2rem; }
+        .btns .btn { flex: 1 1 auto; }
+        .stat b { font-size: 2.4rem; margin-top: 1.25rem; }
+        .t { padding: 1.25rem; }
+        .side { grid-template-columns: 1fr; }
+        .xp { padding: 0.25rem 1.25rem; }
+        .role { grid-template-columns: 1fr; gap: 0.4rem; }
+        section { padding-top: 3.75rem; }
+        .app, .about-text { padding: 1.4rem; }
+        .contact { padding: 3.5rem 1.25rem; }
       }
     </style>
   </head>
@@ -191,58 +201,81 @@
 
     <header class="top">
       <div class="wrap">
-        <a class="brand" href="#top">Kev Stessens<span>.</span></a>
-        <nav aria-label="Sections">
-          <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#background">Background</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
+        <a class="brand" href="#top">Kev Stessens</a>
+        <nav class="pill" aria-label="Sections">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#background">Background</a>
+          <a class="cta" href="#contact">Contact</a>
         </nav>
       </div>
     </header>
 
     <main id="main">
-      <div class="hero" id="top">
-        <div class="wrap">
-          <div>
-            <p class="eyebrow">Vancouver, British Columbia</p>
-            <h1>I build <em>high-performance</em> engineering teams.</h1>
-            <p class="lede">I'm <strong>Kev Stessens</strong>, Head of Software Development Engineering for <strong>Amazon's credit products</strong>. I build and scale engineering organizations, led the <strong>AI transformation</strong> of Amazon's Payments organization in Vancouver, and stay hands-on myself.</p>
-            <div class="actions">
-              <a class="btn primary" href="#contact">Get in touch</a>
-              <a class="btn" href="https://www.linkedin.com/in/kevstessens" rel="me">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-                LinkedIn
-              </a>
-              <a class="btn" href="https://github.com/kevstessens" rel="me">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.82-.26.82-.57v-2c-3.34.72-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.62-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .3"/></svg>
-                GitHub
-              </a>
+      <div class="wrap hero" id="top">
+        <div class="bento">
+          <div class="t intro span-3">
+            <span class="status"><i aria-hidden="true"></i>Vancouver, BC · Amazon</span>
+            <div>
+              <h1>Engineering executive building <span class="grad">high-performance</span> teams.</h1>
+              <p class="lede">I'm <strong>Kev Stessens</strong>, Head of Software Development Engineering for <strong>Amazon's credit products</strong>. I led the AI transformation of Amazon's Payments organization in Vancouver, and I stay hands-on.</p>
+              <div class="btns">
+                <a class="btn primary" href="#contact">Get in touch</a>
+                <a class="btn" href="https://www.linkedin.com/in/kevstessens" rel="me">
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                  LinkedIn
+                </a>
+                <a class="btn" href="https://github.com/kevstessens" rel="me">
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.82-.26.82-.57v-2c-3.34.72-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.62-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .3"/></svg>
+                  GitHub
+                </a>
+              </div>
             </div>
           </div>
-          <div class="photo">
+
+          <div class="t photo">
             <img src="assets/kev.jpg" width="480" height="480" alt="Kev Stessens" fetchpriority="high" />
+            <span class="tag" aria-hidden="true">Kev Stessens</span>
           </div>
+
+          <div class="t stat"><span class="lab">Team</span><b>200+</b><span>engineers across 12 global teams</span></div>
+          <div class="t stat"><span class="lab">Scale</span><b>20M+</b><span>active cardholders in the U.S. and Canada</span></div>
+          <div class="t span-2">
+            <span class="lab">Now</span>
+            <h3>Head of SDE · Amazon Credit Products</h3>
+            <p>Four Amazon-branded credit cards, built with Amazon executives and partner banks in the U.S. and Canada.</p>
+          </div>
+
+          <div class="t ai span-2">
+            <svg class="rings" viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="1.5" aria-hidden="true"><circle cx="50" cy="50" r="18"/><circle cx="50" cy="50" r="32"/><circle cx="50" cy="50" r="46"/></svg>
+            <span class="lab">AI</span>
+            <h3>Led AI transformation</h3>
+            <p>For Amazon's Payments organization in Vancouver, and hands-on with the tools myself.</p>
+          </div>
+          <div class="t stat"><span class="lab">Experience</span><b>15+</b><span>years, from startups to enterprise</span></div>
+          <div class="t stat"><span class="lab">Patent</span><b>US</b><span>11,509,635 · secure data processing</span></div>
         </div>
       </div>
 
       <section id="about" aria-labelledby="about-h">
-        <div class="wrap section-head">
-          <div>
-            <p class="kicker">About</p>
-            <h2 id="about-h">Who I am</h2>
-          </div>
-          <div class="body">
-            <p>I'm a technology leader with over 15 years of experience driving software engineering strategy, in startups, small and mid-sized companies, and enterprise. My background is in <strong>mobile</strong>, <strong>rapid application development</strong>, and <strong>credit and payment processing</strong>.</p>
-            <p>At <strong>Amazon</strong> I lead more than 200 software, systems and quality engineers across 12 global teams, building the software behind Amazon's co-branded credit cards in the U.S. and Canada. My focus is <strong>building high-performance teams</strong>: growing them from the ground up, with a culture of innovation, inclusion and operational excellence.</p>
-            <p>I led the <strong>AI transformation</strong> of Amazon's Payments organization in Vancouver, and I stay hands-on with the tools myself. My job is the team rather than the code, but I have a strong engineering foundation from years of building, founding companies and teaching in Argentina, and I step in when it's needed.</p>
-            <div class="stats" role="list">
-              <div class="stat" role="listitem"><b>15+</b><span>years in software</span></div>
-              <div class="stat" role="listitem"><b>200+</b><span>engineers led across 12 teams</span></div>
-              <div class="stat" role="listitem"><b>20M+</b><span>active cardholders served</span></div>
+        <div class="wrap">
+          <div class="head"><h2 id="about-h">About</h2></div>
+          <div class="bento">
+            <div class="t about-text span-3">
+              <p>I'm a technology leader with over 15 years of experience driving software engineering strategy in startups, small and mid-sized companies, and enterprise. My background is in <strong>mobile</strong>, <strong>rapid application development</strong>, and <strong>credit and payment processing</strong>.</p>
+              <p>At <strong>Amazon</strong> I lead more than 200 software, systems and quality engineers across 12 global teams, building the software behind Amazon's co-branded credit cards in the U.S. and Canada. My focus is <strong>building high-performance teams</strong>: growing them from the ground up, with a culture of innovation, inclusion and operational excellence.</p>
+              <p>I led the <strong>AI transformation</strong> of Amazon's Payments organization in Vancouver, and I stay hands-on with the tools myself. My job is the team rather than the code, but I have a strong engineering foundation from years of building, founding companies and teaching in Argentina, and I step in when it's needed.</p>
+            </div>
+            <div class="side">
+              <div class="t">
+                <span class="lab">Education</span>
+                <ul><li>MBA <span>· ENEB</span></li><li>MSc Computer Science <span>· Universidad Austral</span></li></ul>
+              </div>
+              <div class="t">
+                <span class="lab">Languages</span>
+                <ul><li>English</li><li>Spanish</li></ul>
+              </div>
             </div>
           </div>
         </div>
@@ -250,179 +283,139 @@
 
       <section id="experience" aria-labelledby="exp-h">
         <div class="wrap">
-          <div class="section-head">
-            <div>
-              <p class="kicker">Experience</p>
-              <h2 id="exp-h">Work history</h2>
-            </div>
-            <div></div>
+          <div class="head"><h2 id="exp-h">Experience</h2><p>From startup founder to leading a 200-person organization.</p></div>
+          <div class="t xp">
+            <ol>
+              <li class="role">
+                <p class="when">Sep 2022 – Present<br />Vancouver, BC</p>
+                <div>
+                  <h3>Head of Software Development Engineering</h3>
+                  <p class="org"><b>Amazon</b> · Credit Products <span class="chip now">Current</span></p>
+                  <p class="desc">Lead over 200 software, systems and quality engineers, through three layers of managers across 12 global teams. Own key software for Amazon's credit products, serving more than 20 million active cardholders in the U.S. and Canada and about 15 million new applications a year. Work with Amazon executives and partner banks on four Amazon-branded credit products, and build shared capabilities used by 40+ Amazon businesses worldwide. Led the AI transformation of the Vancouver Payments organization.</p>
+                </div>
+              </li>
+              <li class="role">
+                <p class="when">Mar 2019 – Aug 2022<br />Vancouver, BC</p>
+                <div>
+                  <h3>Software Development Manager</h3>
+                  <p class="org"><b>Amazon</b> · Payments</p>
+                  <p class="desc">Launched three new credit products across North America. Grew the Vancouver Payments team from one person to more than 80 engineers and managers.</p>
+                </div>
+              </li>
+              <li class="role">
+                <p class="when">Sep 2017 – Mar 2019<br />Vancouver, BC</p>
+                <div>
+                  <h3>Software Development Engineer</h3>
+                  <p class="org"><b>Amazon</b> · Credit</p>
+                  <p class="desc">Built machine learning and marketing features for Amazon's credit offers, behind more than 500 billion impressions, and customer acquisition features for credit products in Japan.</p>
+                </div>
+              </li>
+              <li class="role">
+                <p class="when">Mar 2013 – Jun 2017<br />Argentina</p>
+                <div>
+                  <h3>Team Lead and Full Stack Software Engineer</h3>
+                  <p class="org"><b>TekGenesis</b> <span class="chip">Acquired by Salesforce</span></p>
+                  <p class="desc">Started and led the mobile team and defined its development stack. Its APIs and apps are still used by Argentina's largest retailer.</p>
+                </div>
+              </li>
+              <li class="role">
+                <p class="when">Aug 2014 – Mar 2017<br />Argentina</p>
+                <div>
+                  <h3>CTO and Co-Founder</h3>
+                  <p class="org"><b>Edvenio</b></p>
+                  <p class="desc">Led development and technical strategy for a B2B SaaS platform used by 30+ schools and universities, including a machine learning tool serving more than 10,000 active students.</p>
+                </div>
+              </li>
+              <li class="role">
+                <p class="when">Mar 2013 – Jun 2015<br />Argentina</p>
+                <div>
+                  <h3>Founder and Lead Engineer</h3>
+                  <p class="org"><b>Flip Studios</b></p>
+                  <p class="desc">Delivered 15+ projects for customers in Latin America, Europe and North America with small, cost-efficient engineering teams.</p>
+                </div>
+              </li>
+            </ol>
           </div>
-          <ol class="timeline">
-            <li class="role">
-              <p class="when">Sep 2022 – Present<br />Vancouver, BC</p>
-              <div>
-                <h3>Head of Software Development Engineering</h3>
-                <p class="org">Amazon · Credit Products</p>
-                <p>Lead over 200 software, systems and quality engineers, through three layers of managers across 12 global teams. Own key software for Amazon's credit products, serving more than 20 million active cardholders in the U.S. and Canada and about 15 million new applications a year. Work with Amazon executives and partner banks on four Amazon-branded credit products, and build shared capabilities used by 40+ Amazon businesses worldwide. Led the AI transformation of the Vancouver Payments organization.</p>
-                <ul class="tags"><li>Org leadership</li><li>AI transformation</li><li>Payments and credit</li><li>Banking partners</li><li>Operational excellence</li></ul>
-              </div>
-            </li>
-            <li class="role">
-              <p class="when">Mar 2019 – Aug 2022<br />Vancouver, BC</p>
-              <div>
-                <h3>Software Development Manager</h3>
-                <p class="org">Amazon · Payments</p>
-                <p>Launched three new credit products across North America. Grew the Vancouver Payments team from one person to more than 80 engineers and managers.</p>
-              </div>
-            </li>
-            <li class="role">
-              <p class="when">Sep 2017 – Mar 2019<br />Vancouver, BC</p>
-              <div>
-                <h3>Software Development Engineer</h3>
-                <p class="org">Amazon · Credit</p>
-                <p>Built machine learning and marketing features for Amazon's credit offers, behind more than 500 billion impressions, and customer acquisition features for credit products in Japan.</p>
-              </div>
-            </li>
-            <li class="role">
-              <p class="when">Mar 2013 – Jun 2017<br />Argentina</p>
-              <div>
-                <h3>Team Lead and Full Stack Software Engineer</h3>
-                <p class="org">TekGenesis · acquired by Salesforce</p>
-                <p>Started and led the mobile team and defined its development stack. Its APIs and apps are still used by Argentina's largest retailer.</p>
-              </div>
-            </li>
-            <li class="role">
-              <p class="when">Aug 2014 – Mar 2017<br />Argentina</p>
-              <div>
-                <h3>CTO and Co-Founder</h3>
-                <p class="org">Edvenio</p>
-                <p>Led development and technical strategy for a B2B SaaS platform used by 30+ schools and universities, including a machine learning tool serving more than 10,000 active students.</p>
-              </div>
-            </li>
-            <li class="role">
-              <p class="when">Mar 2013 – Jun 2015<br />Argentina</p>
-              <div>
-                <h3>Founder and Lead Engineer</h3>
-                <p class="org">Flip Studios</p>
-                <p>Delivered 15+ projects for customers in Latin America, Europe and North America with small, cost-efficient engineering teams.</p>
-              </div>
-            </li>
-          </ol>
         </div>
       </section>
 
       <section id="projects" aria-labelledby="proj-h">
         <div class="wrap">
-          <div class="section-head">
-            <div>
-              <p class="kicker">Projects</p>
-              <h2 id="proj-h">Things I've built</h2>
-            </div>
-            <div></div>
-          </div>
-
-          <a class="feature" href="/macrosnap-site/" style="margin-top: 2rem;">
-            <div>
-              <div class="app">
-                <img src="assets/macrosnap.png" width="72" height="72" alt="" />
-                <div>
-                  <h3>Macrosnap</h3>
-                  <p class="platform" style="margin-top: 0;">iPhone app · Designed and built solo</p>
-                </div>
+          <div class="head"><h2 id="proj-h">Projects</h2><p>Things I build and support outside the day job.</p></div>
+          <div class="bento">
+            <a class="t app macro span-2" href="/macrosnap-site/">
+              <div class="app-top">
+                <img src="assets/macrosnap.png" width="64" height="64" alt="" />
+                <div><h3>Macrosnap</h3><p class="sub">iPhone app · Designed and built solo</p></div>
+                <span class="arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
               </div>
               <p>A food log for iPhone. Snap a meal and get calories and macros, with your photos and estimates kept on the phone.</p>
-              <span class="more">See Macrosnap <span aria-hidden="true">→</span></span>
-            </div>
-            <ul>
-              <li><span class="dot" style="background: var(--leaf)"></span><span><b>Private by design</b>Photos and estimates stay on the device.</span></li>
-              <li><span class="dot" style="background: var(--honey)"></span><span><b>Fast logging</b>Photo, search or a one-tap quick add.</span></li>
-              <li><span class="dot" style="background: var(--rose)"></span><span><b>Built end to end</b>Design, code, App Store release and marketing site.</span></li>
-            </ul>
-          </a>
-
-          <a class="feature" href="https://www.looty.info" style="margin-top: 1rem;">
-            <div>
-              <div class="app">
-                <img src="assets/looty.png" width="72" height="72" alt="" />
-                <div>
-                  <h3>Looty</h3>
-                  <p class="platform" style="margin-top: 0;">iPhone and Android · Netherlands · Built with two friends</p>
-                </div>
+              <ul class="points">
+                <li><span><b>Private by design.</b> Photos and estimates stay on the device.</span></li>
+                <li><span><b>Fast logging.</b> Photo, search or a one-tap quick add.</span></li>
+                <li><span><b>End to end.</b> Design, code, App Store release and site.</span></li>
+              </ul>
+            </a>
+            <a class="t app looty span-2" href="https://www.looty.info">
+              <div class="app-top">
+                <img src="assets/looty.png" width="64" height="64" alt="" />
+                <div><h3>Looty</h3><p class="sub">iPhone and Android · Netherlands</p></div>
+                <span class="arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
               </div>
-              <p>A free workout rewards app for the Netherlands. Every run, ride, swim or gym session earns Looties, an in-app coin you spend on deals at partner cafés, gyms and shops.</p>
-              <span class="more">See Looty <span aria-hidden="true">→</span></span>
-            </div>
-            <ul>
-              <li><span class="dot" style="background: #007BFF"></span><span><b>Works with your watch</b>Reads workouts from Garmin, Apple Health and Health Connect.</span></li>
-              <li><span class="dot" style="background: var(--honey)"></span><span><b>Ranks and rewards</b>Eight ranks to climb, and higher ranks earn more per workout.</span></li>
-              <li><span class="dot" style="background: var(--leaf)"></span><span><b>Built from scratch</b>Helped two high school friends take it from idea to launch on iOS and Android.</span></li>
-            </ul>
-          </a>
-
-          <h3 class="subhead">Also</h3>
-          <div class="grid">
-            <article class="card">
-              <h3>Secure data patent</h3>
-              <p class="meta">US 11,509,635 B1 · 2022</p>
-              <p>Co-inventor of a data incubator for secure data storage, validation and processing in service-provider networks.</p>
-            </article>
-            <article class="card">
-              <h3>E4E</h3>
-              <p class="meta">Founder and board member · 2013–2017</p>
+              <p>A free workout rewards app for the Netherlands. Every run, ride, swim or gym session earns Looties to spend at partner cafés, gyms and shops.</p>
+              <ul class="points">
+                <li><span><b>Works with your watch.</b> Garmin, Apple Health and Health Connect.</span></li>
+                <li><span><b>Ranks and rewards.</b> Eight ranks, and higher ranks earn more.</span></li>
+                <li><span><b>Built from scratch.</b> With two high school friends, from idea to launch.</span></li>
+              </ul>
+            </a>
+            <div class="t span-2">
+              <span class="lab">Community · 2013–2017</span>
+              <h3>E4E, founder and board member</h3>
               <p>Bootcamps and mentorship that reached 500+ entrepreneurs across Latin America, with the region's leading business schools and VCs.</p>
-            </article>
-            <article class="card">
-              <h3>Universidad Austral</h3>
-              <p class="meta">Professor and researcher · 2013–2017</p>
+            </div>
+            <div class="t span-2">
+              <span class="lab">Teaching · 2013–2017</span>
+              <h3>Universidad Austral, professor</h3>
               <p>Taught system design, software engineering and project management, and worked on research into agent-driven development.</p>
-            </article>
+            </div>
           </div>
         </div>
       </section>
 
       <section id="background" aria-labelledby="bg-h">
         <div class="wrap">
-          <div class="section-head" style="margin-bottom: 2rem;">
-            <div>
-              <p class="kicker">Background</p>
-              <h2 id="bg-h">Education and skills</h2>
-            </div>
-            <div></div>
-          </div>
-          <div class="cols">
-            <div class="card">
-              <h3>Education</h3>
-              <ul>
-                <li><b>Master's, Business Administration</b>ENEB – Escuela de Negocios Europea de Barcelona · 2016–2017</li>
-                <li><b>Master's, Computer Science and Software Engineering</b>Universidad Austral, Buenos Aires · 2010–2014</li>
+          <div class="head"><h2 id="bg-h">Background</h2></div>
+          <div class="bento">
+            <div class="t span-2">
+              <span class="lab">Education</span>
+              <ul class="edu">
+                <li><b>Master's, Business Administration</b><span>ENEB – Escuela de Negocios Europea de Barcelona · 2016–2017</span></li>
+                <li><b>Master's, Computer Science and Software Engineering</b><span>Universidad Austral, Buenos Aires · 2010–2014</span></li>
               </ul>
             </div>
-            <div class="card">
-              <h3>Languages</h3>
-              <ul>
-                <li><b>English</b></li>
-                <li><b>Spanish</b></li>
-              </ul>
-            </div>
-            <div class="card" style="grid-column: 1 / -1;">
-              <h3>Skills</h3>
+            <div class="t span-2">
+              <span class="lab">Skills</span>
               <ul class="tags">
-                <li>Executive leadership</li><li>High-performance teams</li><li>Scaling distributed teams</li><li>Hiring and mentoring</li><li>Payments and credit</li>
-                <li>Mobile</li><li>Rapid application development</li><li>AI transformation</li><li>AI and machine learning</li><li>System design</li><li>Product strategy</li>
+                <li>Executive leadership</li><li>High-performance teams</li><li>Scaling distributed teams</li><li>Hiring and mentoring</li>
+                <li>AI transformation</li><li>AI and machine learning</li><li>Payments and credit</li><li>Mobile</li>
+                <li>Rapid application development</li><li>System design</li><li>Product strategy</li>
               </ul>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="contact" class="contact" aria-labelledby="contact-h">
+      <section id="contact" aria-labelledby="contact-h">
         <div class="wrap">
-          <p class="kicker">Contact</p>
-          <h2 id="contact-h" style="margin-top: 0.75rem;">Let's talk.</h2>
-          <p>Hiring, building something, or just want to compare notes on engineering teams? LinkedIn is the best way to reach me.</p>
-          <div class="actions">
-            <a class="btn primary" href="https://www.linkedin.com/in/kevstessens">Message me on LinkedIn</a>
-            <a class="btn" href="https://github.com/kevstessens">GitHub</a>
+          <div class="t contact">
+            <span class="lab">Contact</span>
+            <h2 id="contact-h">Let's talk.</h2>
+            <p>Hiring, building something, or comparing notes on engineering teams? LinkedIn is the best way to reach me.</p>
+            <div class="btns">
+              <a class="btn primary" href="https://www.linkedin.com/in/kevstessens">Message me on LinkedIn</a>
+              <a class="btn" href="https://github.com/kevstessens">GitHub</a>
+            </div>
           </div>
         </div>
       </section>
@@ -430,8 +423,8 @@
 
     <footer>
       <div class="wrap">
-        <span>© 2026 Kev Stessens</span>
-        <span>Vancouver, BC · <a href="/macrosnap-site/">Macrosnap</a></span>
+        <span>© 2026 Kev Stessens · Vancouver, BC</span>
+        <span><a href="https://www.linkedin.com/in/kevstessens">LinkedIn</a> · <a href="https://github.com/kevstessens">GitHub</a> · <a href="/macrosnap-site/">Macrosnap</a></span>
       </div>
     </footer>
   </body>
